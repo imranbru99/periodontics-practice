@@ -248,5 +248,7 @@ Staff: chair-facing appointment updates."],
                 ]
             );
         }
+
+        $this->call(BusinessOpsSeeder::class);
     }
 }
